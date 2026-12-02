@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+3f85a4bf638a1beaf2ae4e0c9f8caeebfcdeed1ecd5d4e93a0a9795e3ddfe7bb  sc_simulation_recommended_win_lin_v1.0.0.zip
+f1ef18b4ac1c7a4153b81ea93ea241a37b7b0cad33b4607bed0a711c5df6991f  install_simulation_recommended.ps1
